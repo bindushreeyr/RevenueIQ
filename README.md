@@ -39,6 +39,23 @@ Choose a month to compare category revenue, review profit or loss and inspect th
 - The app sends monthly and category aggregates and a list of possible checks to Groq. It validates the returned category names and option numbers and replaces duplicate checks with unused options.
 - The recommendations are questions to investigate. The model does not determine the root cause of a sales change.
 
+## Dataset
+
+**Source:** [E-Commerce Data – Kaggle](https://www.kaggle.com/datasets/benroshan/ecommerce-data)
+
+**Domain:** Indian E-Commerce and Retail Analytics  
+**Time Period:** April 2018 – March 2019  
+**Currency:** Indian Rupees (INR)
+
+| Dataset | Records after cleaning | Description |
+|---------|------------------------|-------------|
+| List of Orders | 500 | Customer and order information |
+| Order Details | 1,500 | Product-level sales and profitability |
+| Sales Target | 36 | Monthly category-wise sales targets |
+
+The dataset was cleaned and transformed using Python
+and Pandas before loading into MySQL for analysis.
+
 ## Data preparation and model
 
 The three source files are List of Orders.csv, Order Details.csv and Sales target.csv. The cleaning notebook removes 60 empty order rows and converts the order and target dates.
