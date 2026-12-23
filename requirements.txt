@@ -1,0 +1,8 @@
+pandas
+numpy
+mysql-connector-python
+python-dotenv
+groq
+streamlit
+plotly
+jupyter
